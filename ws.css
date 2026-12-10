@@ -140,6 +140,16 @@ details[open] > *:not(summary) {
   animation-fill-mode: forwards;
 }
 
+.fadeIn3 {
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-delay: 0;
+  animation-duration: 0;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
