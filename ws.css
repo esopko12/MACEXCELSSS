@@ -145,7 +145,6 @@ details[open] > *:not(summary) {
   animation-name: fadeIn;
   animation-delay: 0;
   animation-duration: 0;
-  animation-timing-function: ease-in;
   animation-fill-mode: forwards;
 }
 
